@@ -48,7 +48,7 @@ Los datos vienen del histórico de viajes de [Datos Abiertos de Ecobici](https:/
 
 3. Descarga los CSV de enero, julio y noviembre de 2025 y guárdalos en `data/raw/` como `2025-01.csv`, `2025-07.csv` y `2025-11.csv`.
 
-4. Abre `notebook/raw_data.ipynb`. Antes de ejecutarlo, cambia las rutas de los archivos por las de tu computadora.
+4. Abre `notebook/raw_data.ipynb` y ejecútalo desde la carpeta `notebook/` (las rutas son relativas).
 
 ## 📁 Estructura
 
