@@ -1,0 +1,8 @@
+# Los datos crudos pesan demasiado para GitHub
+data/
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.env
